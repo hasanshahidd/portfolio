@@ -9,8 +9,8 @@ export default function Skills() {
     <section id="skills" className="section-pad">
       <SectionHeading
         eyebrow="04 / Capabilities"
-        title={<>A full GenAI &amp; data <em>toolchain</em></>}
-        subtitle="From multi-agent orchestration and RAG down to the ETL, cloud and safety layers that make AI production-ready."
+        title={<>A full-stack AI &amp; data <em>toolchain</em></>}
+        subtitle="From full-stack web and backend APIs to multi-agent orchestration, RAG, data pipelines and the cloud and safety layers that make it production-ready."
       />
 
       <div className="grid gap-12 lg:grid-cols-2 lg:items-center">

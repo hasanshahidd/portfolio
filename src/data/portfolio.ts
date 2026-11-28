@@ -3,9 +3,9 @@
 export const profile = {
   name: 'Hassan Shahid',
   firstName: 'Hassan',
-  title: 'Agentic AI Engineer / Data Scientist',
+  title: 'AI Full Stack Engineer · Backend Engineer · Data Scientist',
   tagline:
-    'I help enterprises turn ambitious AI ideas into production systems they can trust: multi-agent orchestration, RAG, and LLM intelligence for GRC, banking compliance, and procurement.',
+    'I build production software end to end: full-stack web apps, backend APIs and data pipelines, with AI agents, RAG and LLMs on top. Delivered across GRC, banking compliance, procurement and healthcare.',
   location: 'Lahore, Pakistan',
   email: 'ch.hassanshahid3@gmail.com',
   phone: '+92-336-7798256',
@@ -17,9 +17,9 @@ export const profile = {
 } as const
 
 export const about = [
-  'I am an Agentic AI Engineer and Data Scientist who helps organizations move from "we should use AI" to systems they can actually run in production. I work closely with clients and stakeholders to understand the business problem first, then design the GenAI architecture that solves it.',
+  'I am an AI Full Stack Engineer, Backend Engineer and Data Scientist who helps organizations move from "we should use AI" to software they can actually run in production. I build the whole stack: React and Next.js frontends, Python and Node backends, data and ML pipelines, and AI agents on top, starting from the business problem, not the tool.',
   'My focus is regulated, high-stakes work: governance, risk and compliance, banking compliance, and procurement. Every solution I deliver ships with guardrails, confidence scoring, role-based access and audit-ready logging, so it holds up to real enterprise and regulatory scrutiny.',
-  'Over the past three years I have led analytics teams, shipped machine-learning models on datasets of ten million rows and more, and built multi-agent platforms now running in production. I care about outcomes leadership can measure: faster audits, shorter procurement cycles, and millions of dollars saved.',
+  'Over the past three years I have led analytics teams, shipped machine-learning models on datasets of ten million rows and more, and built full-stack products and multi-agent platforms now running in production. I care about outcomes leadership can measure: faster audits, shorter procurement cycles, and millions of dollars saved.',
 ]
 
 export type SkillGroup = { title: string; tags: string[]; icon: string }
@@ -28,6 +28,21 @@ export const skills: SkillGroup[] = [
     title: 'GenAI & LLM Engineering',
     icon: 'sparkles',
     tags: ['LangChain', 'CrewAI', 'AutoGen', 'ReAct', 'RAG', 'Pinecone', 'FAISS', 'Chroma', 'STT / TTS'],
+  },
+  {
+    title: 'Full-Stack Development',
+    icon: 'layers',
+    tags: ['React', 'Next.js', 'TypeScript', 'Tailwind', 'Node.js', 'REST APIs', 'JWT / OAuth'],
+  },
+  {
+    title: 'Backend Engineering',
+    icon: 'cpu',
+    tags: ['Python', 'FastAPI', 'Flask', 'Node.js / Express', 'PostgreSQL', 'MySQL', 'MongoDB', 'Async'],
+  },
+  {
+    title: 'Automation & Workflows',
+    icon: 'share',
+    tags: ['n8n', 'GoHighLevel (GHL)', 'Make.com', 'Webhooks', 'API Integrations'],
   },
   {
     title: 'Enterprise AI Solutions',
@@ -40,9 +55,9 @@ export const skills: SkillGroup[] = [
     tags: ['GPT-4 / 4o', 'Claude', 'Open-source LLMs', 'Prompt Design', 'Function Calling'],
   },
   {
-    title: 'Python & ML Stack',
-    icon: 'code',
-    tags: ['Python', 'FastAPI', 'Flask', 'Dash', 'React', 'pandas', 'NumPy', 'scikit-learn', 'TensorFlow', 'PyTorch', 'NLP'],
+    title: 'Data Science & ML',
+    icon: 'chart',
+    tags: ['pandas', 'NumPy', 'scikit-learn', 'XGBoost', 'TensorFlow', 'PyTorch', 'NLP', 'Statistics'],
   },
   {
     title: 'Data Engineering',
@@ -68,14 +83,14 @@ export const skills: SkillGroup[] = [
 
 // Tech strip for the scrolling marquee (top tape).
 export const marqueeTech = [
-  'LangChain', 'CrewAI', 'GPT-4o', 'Claude', 'RAG', 'Pinecone', 'FastAPI', 'AWS',
-  'Azure', 'Docker', 'Kubernetes', 'PyTorch', 'TensorFlow', 'Power BI', 'Python', 'Snowflake',
+  'LangChain', 'CrewAI', 'GPT-4o', 'Claude', 'RAG', 'Pinecone', 'FastAPI', 'Node.js',
+  'Next.js', 'TypeScript', 'n8n', 'React', 'Docker', 'Kubernetes', 'PyTorch', 'Python', 'PostgreSQL', 'Power BI', 'AWS',
 ]
 
 // Domains / specialties strip (bottom tape, runs the other way).
 export const marqueeDomains = [
-  'Enterprise GenAI', 'GRC & Compliance', 'Procurement Intelligence', 'Banking Compliance',
-  'Voice AI', 'RAG Systems', 'Multi-Agent Orchestration', 'Document Intelligence', 'Data Engineering',
+  'Full-Stack Development', 'Backend Engineering', 'Enterprise GenAI', 'GRC & Compliance', 'Procurement Intelligence',
+  'Automation (n8n / GHL)', 'Voice AI', 'RAG Systems', 'Multi-Agent Orchestration', 'Data Engineering', 'Data Science',
 ]
 
 export type Service = { title: string; desc: string; icon: string }
@@ -86,6 +101,11 @@ export const services: Service[] = [
     desc: 'End-to-end design of production LLM systems, from retrieval and orchestration to guardrails, evaluation and deployment.',
   },
   {
+    title: 'Full-Stack & Backend Engineering',
+    icon: 'layers',
+    desc: 'Complete web products front to back: React and Next.js frontends, Python and Node backends, REST APIs, auth and databases, built to scale.',
+  },
+  {
     title: 'RAG & Compliance Copilots',
     icon: 'shield',
     desc: 'Natural-language assistants over your policies, controls and documents, with validation, confidence scoring and audit-ready traces.',
@@ -93,7 +113,7 @@ export const services: Service[] = [
   {
     title: 'Agentic Automation',
     icon: 'share',
-    desc: 'Multi-agent workflows that resolve real tasks like procurement, intake and reporting, with human-in-the-loop and spend guardrails.',
+    desc: 'Multi-agent workflows and no-code automation (n8n, GoHighLevel) that resolve real tasks like procurement, intake and reporting, with human-in-the-loop and spend guardrails.',
   },
   {
     title: 'Data Science & ML',
@@ -139,7 +159,7 @@ export type Experience = {
 }
 export const experience: Experience[] = [
   {
-    role: 'AI/ML Engineer, GenAI & Enterprise Systems',
+    role: 'AI Full Stack Engineer, GenAI & Enterprise Systems',
     company: 'Liztek',
     period: 'Sep 2025 to Present',
     points: [
@@ -147,6 +167,8 @@ export const experience: Experience[] = [
       'Led a banking engagement with State Bank of North America, building a compliance intelligence layer over their regulatory schema that automates control mapping, audit evidence retrieval and regulatory reporting with LLM-powered RAG.',
       'Designed safe multi-table agentic query pipelines with full RBAC and tenant isolation, cutting audit preparation time by 60 to 70 percent.',
       'Built guardrails and confidence scoring into LLM agents to meet enterprise and regulatory standards.',
+      'Built full-stack features end to end: React and Next.js frontends with FastAPI and PostgreSQL backends, REST APIs, RBAC and multi-tenant isolation.',
+      'Built automation workflows in n8n (API, webhook and database triggers) and configured GoHighLevel (GHL) CRM pipelines for client-facing processes.',
       'Collaborated cross-functionally with product, compliance and engineering teams to align AI outputs with real enterprise workflows and audit requirements.',
     ],
   },
